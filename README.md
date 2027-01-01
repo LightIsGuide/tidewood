@@ -2,6 +2,8 @@
 
 A 3D island game for phone and computer browsers. Chop trees, saw planks, build a seaside city district by district, and defend its roads from waves of crab raiders.
 
+**Play: https://lightisguide.github.io/tidewood/**
+
 - 30 levels, then endless goals
 - 17 city districts to unlock, five islands to sail to
 - Four kinds of towers: archer, boulder, frost and storm
